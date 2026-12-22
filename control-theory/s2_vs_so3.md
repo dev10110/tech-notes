@@ -150,7 +150,7 @@ $$
 p = \frac{1}{1 + \eta_z} \begin{bmatrix} \eta_x \\ \eta_y \end{bmatrix}
 $$
 
-and here the $$SO(3)$$ geodesic is exactly a straight line! While initially this surprised me, there is a simple reason: up to scale, the quaternion of $$R_\eta$$ is $$(1, p_y, -p_x, 0)$$. A geodesic between two quaternions lies in a plane through the origin, and dividing by the first component turns that plane into a straight line in $$p$$.
+and here the $$SO(3)$$ geodesic is exactly a straight line!
 
 ### What if the error is small?
 
@@ -248,5 +248,5 @@ This does not break the controller, or its stability proofs. The thrust error st
 "Take the shortest path" is only well defined once you say which space you are in. If you care about the full attitude, use $$SO(3)$$. If you only care about one direction, use $$S^2$$.
 
 ## References
-1. T. Lee, M. Leok and N. H. McClamroch, "Geometric tracking control of a quadrotor UAV on SE(3)," 49th IEEE Conference on Decision and Control (CDC), 2010, pp. 5420-5425, doi: 10.1109/CDC.2010.5717652.
+1. T. Lee, M. Leok and N. H. McClamroch, ["Geometric tracking control of a quadrotor UAV on SE(3)"](https://arxiv.org/abs/1003.2005v1), 49th IEEE Conference on Decision and Control (CDC), 2010, pp. 5420-5425, doi: 10.1109/CDC.2010.5717652.
 2. F. Bullo, R. M. Murray and A. Sarti, ["Control on the Sphere and Reduced Attitude Stabilization"](https://resolver.caltech.edu/CaltechCDSTR:1995.CIT-CDS-95-005), 1995.
